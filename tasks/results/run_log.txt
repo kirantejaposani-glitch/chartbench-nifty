@@ -1490,3 +1490,11 @@
 05:59:40 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
 05:59:41 gemma-4-31b-it: busy, resting 60s
 05:59:42 gemini-3-flash-preview: rate limit, resting 90s
+06:02:12 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+06:02:12 STATUS gemma-4-31b-it: 74 done / 45 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+06:02:13 gemma-4-31b-it: busy, resting 60s
+06:02:14 gemini-3-flash-preview: rate limit, resting 90s
+06:02:45 gemma-4-26b-a4b-it: busy, resting 60s
+06:03:16 gemma-4-31b-it: busy, resting 60s
+06:05:47 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+06:05:47 gemini-3-flash-preview: rate limit, resting 90s
