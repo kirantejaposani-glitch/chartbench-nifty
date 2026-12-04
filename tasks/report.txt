@@ -1,0 +1,22 @@
+CHARTBENCH REPORT - can AI models read NIFTY candlestick charts?
+
+1. OVERALL (share of questions answered correctly)
+   gemma-4-31b-it                100%   (3 answered, 0% unreadable replies)
+   gemini-3.5-flash-lite          70%   (10 answered, 0% unreadable replies)
+
+2. BY CHART DIFFICULTY (easy = 20 bars, medium = 60 bars + BB, hard = 150 bars + BB + 2 MAs)
+   gemma-4-31b-it               easy -   medium -   hard -
+   gemini-3.5-flash-lite        easy 70%   medium -   hard -
+
+3. BY QUESTION TYPE
+   Last candle green/red        gemma-4-31b-it: - | gemini-3.5-flash-lite: -
+   HH / LL / inside / outside   gemma-4-31b-it: - | gemini-3.5-flash-lite: -
+   A vs B: higher high          gemma-4-31b-it: - | gemini-3.5-flash-lite: -
+   Count green in last 10       gemma-4-31b-it: - | gemini-3.5-flash-lite: -
+   Close vs Bollinger bands     gemma-4-31b-it: - | gemini-3.5-flash-lite: -
+
+4. CLOSE CALLS (A vs B, HH/LL, BB): accuracy when the price difference is small vs large
+   gemma-4-31b-it               tiny (<0.1 ATR) -   small (0.1-0.3) -   clear (>0.3) -
+   gemini-3.5-flash-lite        tiny (<0.1 ATR) -   small (0.1-0.3) -   clear (>0.3) -
+
+Cells marked '-' have fewer than 5 answers so far.

@@ -1,0 +1,6 @@
+# never commit API keys
+*.key
+*key*.txt
+.env
+__pycache__/
+models_available.txt

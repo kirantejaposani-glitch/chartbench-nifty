@@ -1,0 +1,25 @@
+{"id": "hard_037_hh_ll", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "lower low only", "parsed": "lower low only", "answer": "lower low only", "correct": true}
+{"id": "hard_027_ab_higher_high", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "A", "parsed": "A", "answer": "A", "correct": true}
+{"id": "hard_000_last_color", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "green", "parsed": "green", "answer": "red", "correct": false}
+{"id": "hard_014_last_color", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "hard_015_ab_higher_high", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "easy_036_hh_ll", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "lower low only", "parsed": "lower low only", "answer": "lower low only", "correct": true}
+{"id": "medium_035_bb_close", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "above the upper band", "parsed": "above the upper band", "answer": "above the upper band", "correct": true}
+{"id": "hard_037_ab_higher_high", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "medium_007_hh_ll", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "inside", "parsed": "inside", "answer": "higher high only", "correct": false}
+{"id": "hard_017_bb_close", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "hard_018_bb_close", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "above the upper band", "parsed": "above the upper band", "answer": "inside the bands", "correct": false}
+{"id": "easy_026_ab_higher_high", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "medium_028_last_color", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "medium_024_green_count_last10", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "8", "parsed": "8", "answer": "9", "correct": false}
+{"id": "hard_017_hh_ll", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "inside", "parsed": "inside", "answer": "lower low only", "correct": false}
+{"id": "medium_005_last_color", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "hard_029_bb_close", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "easy_029_ab_higher_high", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "A", "parsed": "A", "answer": "A", "correct": true}
+{"id": "medium_021_last_color", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "medium_004_green_count_last10", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "4", "parsed": "4", "answer": "4", "correct": true}
+{"id": "hard_023_bb_close", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "easy_039_last_color", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "medium_003_green_count_last10", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "5", "parsed": "5", "answer": "4", "correct": false}
+{"id": "hard_027_last_color", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "hard_022_hh_ll", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "higher high only", "parsed": "higher high only", "answer": "higher high only", "correct": true}
