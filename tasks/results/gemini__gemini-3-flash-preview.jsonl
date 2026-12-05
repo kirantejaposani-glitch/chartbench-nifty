@@ -23,3 +23,23 @@
 {"id": "medium_003_green_count_last10", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "5", "parsed": "5", "answer": "4", "correct": false}
 {"id": "hard_027_last_color", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
 {"id": "hard_022_hh_ll", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "higher high only", "parsed": "higher high only", "answer": "higher high only", "correct": true}
+{"id": "easy_038_green_count_last10", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "4", "parsed": "4", "answer": "4", "correct": true}
+{"id": "medium_010_bb_close", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "easy_022_ab_higher_high", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "A", "parsed": "A", "answer": "A", "correct": true}
+{"id": "hard_012_ab_higher_high", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "A", "parsed": "A", "answer": "A", "correct": true}
+{"id": "hard_016_last_color", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "medium_005_ab_higher_high", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "hard_033_bb_close", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "easy_022_last_color", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "easy_026_hh_ll", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "lower low only", "parsed": "lower low only", "answer": "lower low only", "correct": true}
+{"id": "easy_005_hh_ll", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "higher high only", "parsed": "higher high only", "answer": "outside", "correct": false}
+{"id": "hard_039_bb_close", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "medium_027_ab_higher_high", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "A", "parsed": "A", "answer": "A", "correct": true}
+{"id": "medium_011_green_count_last10", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "7", "parsed": "7", "answer": "7", "correct": true}
+{"id": "medium_037_bb_close", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "easy_023_last_color", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "easy_037_hh_ll", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "higher high only", "parsed": "higher high only", "answer": "higher high only", "correct": true}
+{"id": "hard_001_hh_ll", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "inside", "parsed": "inside", "answer": "inside", "correct": true}
+{"id": "easy_039_hh_ll", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "higher high only", "parsed": "higher high only", "answer": "higher high only", "correct": true}
+{"id": "easy_014_green_count_last10", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "6", "parsed": "6", "answer": "6", "correct": true}
+{"id": "easy_021_ab_higher_high", "provider": "gemini", "model": "gemini-3-flash-preview", "raw": "A", "parsed": "A", "answer": "A", "correct": true}

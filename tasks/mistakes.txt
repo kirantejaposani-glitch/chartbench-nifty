@@ -1,0 +1,27 @@
+CHARTBENCH - HOW MODELS GET IT WRONG
+
+== gemini-3-flash-preview
+   HH/LL right, by true answer: higher high only: 3/4, inside: 1/1, lower low only: 3/4, outside: 0/1
+   most common HH/LL mistakes: 'higher high only' read as 'inside' x1; 'lower low only' read as 'inside' x1; 'outside' read as 'higher high only' x1
+   counting (6 answers): exact 4, too high 1, too low 1, off by exactly 1: 2, average error +0.00
+
+== gemini-3.1-flash-lite
+   HH/LL right, by true answer: higher high only: 1/11, inside: 3/3, lower low only: 2/15, outside: 0/3
+   most common HH/LL mistakes: 'lower low only' read as 'outside' x6; 'lower low only' read as 'inside' x6; 'higher high only' read as 'inside' x5
+   counting (25 answers): exact 7, too high 2, too low 16, off by exactly 1: 6, average error -0.92
+
+== gemini-3.5-flash-lite
+   HH/LL right, by true answer: higher high only: 1/11, inside: 3/3, lower low only: 4/15, outside: 1/3
+   most common HH/LL mistakes: 'higher high only' read as 'outside' x6; 'lower low only' read as 'inside' x5; 'lower low only' read as 'outside' x5
+   counting (25 answers): exact 9, too high 2, too low 14, off by exactly 1: 7, average error -0.80
+
+== gemma-4-26b-a4b-it
+   HH/LL right, by true answer: higher high only: 7/11, inside: 2/3, lower low only: 6/13, outside: 1/3
+   most common HH/LL mistakes: 'lower low only' read as 'outside' x3; 'lower low only' read as 'higher high only' x3; 'higher high only' read as 'outside' x3
+   counting (25 answers): exact 12, too high 9, too low 4, off by exactly 1: 6, average error +0.24
+
+== gemma-4-31b-it
+   HH/LL right, by true answer: higher high only: 10/11, inside: 2/3, lower low only: 9/15, outside: 2/3
+   most common HH/LL mistakes: 'lower low only' read as 'higher high only' x3; 'lower low only' read as 'outside' x2; 'inside' read as 'lower low only' x1
+   counting (25 answers): exact 9, too high 12, too low 4, off by exactly 1: 13, average error +0.40
+

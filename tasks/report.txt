@@ -1,22 +1,31 @@
-CHARTBENCH REPORT - can AI models read NIFTY candlestick charts?
+CHARTBENCH REPORT - can AI models read NIFTY candlestick charts?  [core set: same 150 questions for every model]
 
 1. OVERALL (share of questions answered correctly)
-   gemma-4-31b-it                100%   (3 answered, 0% unreadable replies)
-   gemini-3.5-flash-lite          70%   (10 answered, 0% unreadable replies)
+   gemini-3-flash-preview         84%   (45 answered, 0% unreadable replies)
+   gemma-4-31b-it                 82%   (150 answered, 0% unreadable replies)
+   gemma-4-26b-a4b-it             78%   (144 answered, 0% unreadable replies)
+   gemini-3.5-flash-lite          69%   (150 answered, 0% unreadable replies)
+   gemini-3.1-flash-lite          66%   (150 answered, 0% unreadable replies)
 
 2. BY CHART DIFFICULTY (easy = 20 bars, medium = 60 bars + BB, hard = 150 bars + BB + 2 MAs)
-   gemma-4-31b-it               easy -   medium -   hard -
-   gemini-3.5-flash-lite        easy 70%   medium -   hard -
+   gemini-3-flash-preview       easy 93%   medium 77%   hard 83%
+   gemma-4-31b-it               easy 92%   medium 86%   hard 73%
+   gemma-4-26b-a4b-it           easy 94%   medium 82%   hard 66%
+   gemini-3.5-flash-lite        easy 65%   medium 76%   hard 65%
+   gemini-3.1-flash-lite        easy 62%   medium 80%   hard 56%
 
 3. BY QUESTION TYPE
-   Last candle green/red        gemma-4-31b-it: - | gemini-3.5-flash-lite: -
-   HH / LL / inside / outside   gemma-4-31b-it: - | gemini-3.5-flash-lite: -
-   A vs B: higher high          gemma-4-31b-it: - | gemini-3.5-flash-lite: -
-   Count green in last 10       gemma-4-31b-it: - | gemini-3.5-flash-lite: -
-   Close vs Bollinger bands     gemma-4-31b-it: - | gemini-3.5-flash-lite: -
+   Last candle green/red        gemini-3-flash-preview: 90% | gemma-4-31b-it: 97% | gemma-4-26b-a4b-it: 94% | gemini-3.5-flash-lite: 89% | gemini-3.1-flash-lite: 92%
+   HH / LL / inside / outside   gemini-3-flash-preview: 70% | gemma-4-31b-it: 72% | gemma-4-26b-a4b-it: 53% | gemini-3.5-flash-lite: 28% | gemini-3.1-flash-lite: 19%
+   A vs B: higher high          gemini-3-flash-preview: 100% | gemma-4-31b-it: 97% | gemma-4-26b-a4b-it: 94% | gemini-3.5-flash-lite: 89% | gemini-3.1-flash-lite: 92%
+   Count green in last 10       gemini-3-flash-preview: 67% | gemma-4-31b-it: 36% | gemma-4-26b-a4b-it: 48% | gemini-3.5-flash-lite: 36% | gemini-3.1-flash-lite: 28%
+   Close vs Bollinger bands     gemini-3-flash-preview: 89% | gemma-4-31b-it: 100% | gemma-4-26b-a4b-it: 100% | gemini-3.5-flash-lite: 100% | gemini-3.1-flash-lite: 95%
 
 4. CLOSE CALLS (A vs B, HH/LL, BB): accuracy when the price difference is small vs large
-   gemma-4-31b-it               tiny (<0.1 ATR) -   small (0.1-0.3) -   clear (>0.3) -
-   gemini-3.5-flash-lite        tiny (<0.1 ATR) -   small (0.1-0.3) -   clear (>0.3) -
+   gemini-3-flash-preview       tiny (<0.1 ATR) -   small (0.1-0.3) -   clear (>0.3) 95%
+   gemma-4-31b-it               tiny (<0.1 ATR) 80%   small (0.1-0.3) 62%   clear (>0.3) 97%
+   gemma-4-26b-a4b-it           tiny (<0.1 ATR) 70%   small (0.1-0.3) 40%   clear (>0.3) 93%
+   gemini-3.5-flash-lite        tiny (<0.1 ATR) 40%   small (0.1-0.3) 31%   clear (>0.3) 84%
+   gemini-3.1-flash-lite        tiny (<0.1 ATR) 40%   small (0.1-0.3) 31%   clear (>0.3) 79%
 
 Cells marked '-' have fewer than 5 answers so far.

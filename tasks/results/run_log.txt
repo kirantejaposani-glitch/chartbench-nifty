@@ -1498,3 +1498,1175 @@
 06:03:16 gemma-4-31b-it: busy, resting 60s
 06:05:47 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
 06:05:47 gemini-3-flash-preview: rate limit, resting 90s
+06:07:13 STATUS gemma-4-31b-it: 75 done / 44 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+06:08:14 gemma-4-31b-it: busy, resting 60s
+06:08:15 gemma-4-26b-a4b-it: busy, resting 60s
+06:08:16 gemini-3-flash-preview: rate limit, resting 90s
+06:10:39 gemma-4-26b-a4b-it: busy, resting 60s
+06:10:40 gemma-4-31b-it: busy, resting 60s
+06:10:40 gemini-3-flash-preview: rate limit, resting 90s
+06:11:41 gemma-4-31b-it: busy, resting 60s
+06:11:43 gemma-4-26b-a4b-it: busy, resting 60s
+06:12:13 gemini-3-flash-preview: rate limit, resting 90s
+06:12:13 STATUS gemma-4-31b-it: 76 done / 43 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+06:13:33 gemma-4-26b-a4b-it: busy, resting 60s
+06:13:49 gemma-4-31b-it: busy, resting 60s
+06:13:49 gemini-3-flash-preview: rate limit, resting 90s
+06:15:31 gemma-4-26b-a4b-it: busy, resting 60s
+06:16:16 gemini-3-flash-preview: rate limit, resting 90s
+06:16:19 gemma-4-31b-it: busy, resting 60s
+06:16:36 gemma-4-26b-a4b-it: busy, resting 60s
+06:17:40 gemma-4-31b-it: busy, resting 60s
+06:17:40 STATUS gemma-4-31b-it: 78 done / 41 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+06:19:40 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+06:20:07 gemma-4-31b-it: busy, resting 60s
+06:20:07 gemini-3-flash-preview: rate limit, resting 90s
+06:22:11 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+06:22:12 gemma-4-31b-it: busy, resting 60s
+06:22:12 gemini-3-flash-preview: rate limit, resting 90s
+06:24:42 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+06:24:42 STATUS gemma-4-31b-it: 78 done / 41 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+06:24:44 gemma-4-31b-it: busy, resting 60s
+06:24:44 gemini-3-flash-preview: rate limit, resting 90s
+06:27:14 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+06:28:01 gemini-3-flash-preview: rate limit, resting 90s
+06:28:31 gemma-4-31b-it: busy, resting 60s
+06:28:34 gemma-4-26b-a4b-it: busy, resting 60s
+06:29:31 gemini-3-flash-preview: rate limit, resting 90s
+06:29:32 gemma-4-31b-it: busy, resting 60s
+06:31:35 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+06:31:35 STATUS gemma-4-31b-it: 79 done / 40 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+06:31:59 gemma-4-31b-it: busy, resting 60s
+06:31:59 gemini-3-flash-preview: rate limit, resting 90s
+06:32:07 gemma-4-26b-a4b-it: busy, resting 60s
+06:33:03 gemma-4-31b-it: busy, resting 60s
+06:33:10 gemma-4-26b-a4b-it: busy, resting 60s
+06:33:32 gemini-3-flash-preview: rate limit, resting 90s
+06:34:06 gemma-4-31b-it: busy, resting 60s
+06:36:12 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+06:36:39 gemini-3-flash-preview: rate limit, resting 90s
+06:36:39 STATUS gemma-4-31b-it: 80 done / 39 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+06:36:43 gemma-4-31b-it: busy, resting 60s
+06:36:45 gemma-4-26b-a4b-it: busy, resting 60s
+06:41:38 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+06:41:43 gemma-4-31b-it: busy, resting 60s
+06:41:43 gemini-3-flash-preview: rate limit, resting 90s
+06:41:43 STATUS gemma-4-31b-it: 81 done / 38 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+06:44:10 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+06:45:35 gemini-3-flash-preview: rate limit, resting 90s
+06:45:56 gemma-4-31b-it: busy, resting 60s
+06:45:57 gemma-4-26b-a4b-it: busy, resting 60s
+06:47:06 gemma-4-31b-it: busy, resting 60s
+06:47:07 gemma-4-26b-a4b-it: busy, resting 60s
+06:47:07 STATUS gemma-4-31b-it: 82 done / 37 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+06:47:07 gemini-3-flash-preview: rate limit, resting 90s
+06:48:46 gemma-4-31b-it: busy, resting 60s
+06:48:47 gemma-4-26b-a4b-it: busy, resting 60s
+06:48:48 gemini-3-flash-preview: rate limit, resting 90s
+06:50:29 gemma-4-26b-a4b-it: busy, resting 60s
+06:50:32 gemma-4-31b-it: busy, resting 60s
+06:50:32 gemini-3-flash-preview: rate limit, resting 90s
+06:51:30 gemma-4-26b-a4b-it: busy, resting 60s
+06:53:01 gemma-4-31b-it: busy, resting 60s
+06:53:02 gemini-3-flash-preview: rate limit, resting 90s
+06:53:02 STATUS gemma-4-31b-it: 84 done / 35 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+06:53:03 gemma-4-26b-a4b-it: busy, resting 60s
+06:54:44 gemma-4-31b-it: busy, resting 60s
+06:54:45 gemma-4-26b-a4b-it: busy, resting 60s
+06:54:46 gemini-3-flash-preview: rate limit, resting 90s
+06:55:47 gemma-4-31b-it: busy, resting 60s
+06:57:47 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+06:58:16 gemma-4-31b-it: busy, resting 60s
+06:58:16 gemini-3-flash-preview: rate limit, resting 90s
+06:58:16 STATUS gemma-4-31b-it: 84 done / 35 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+06:58:21 gemma-4-26b-a4b-it: busy, resting 60s
+07:02:01 gemma-4-31b-it: no reply (The read operation timed out), resting 30s
+07:02:02 gemma-4-26b-a4b-it: busy, resting 60s
+07:02:02 gemini-3-flash-preview: rate limit, resting 90s
+07:02:34 gemma-4-31b-it: busy, resting 60s
+07:05:04 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:05:04 STATUS gemma-4-31b-it: 85 done / 34 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+07:05:05 gemma-4-31b-it: busy, resting 60s
+07:05:06 gemini-3-flash-preview: rate limit, resting 90s
+07:05:37 gemma-4-26b-a4b-it: busy, resting 60s
+07:06:09 gemma-4-31b-it: busy, resting 60s
+07:08:39 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:08:39 gemini-3-flash-preview: rate limit, resting 90s
+07:08:40 gemma-4-31b-it: busy, resting 60s
+07:11:10 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:11:10 STATUS gemma-4-31b-it: 85 done / 34 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+07:11:11 gemma-4-31b-it: busy, resting 60s
+07:11:11 gemini-3-flash-preview: rate limit, resting 90s
+07:11:43 gemma-4-26b-a4b-it: busy, resting 60s
+07:12:14 gemma-4-31b-it: busy, resting 60s
+07:14:44 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:14:44 gemini-3-flash-preview: rate limit, resting 90s
+07:14:46 gemma-4-31b-it: busy, resting 60s
+07:17:08 gemma-4-26b-a4b-it: busy, resting 60s
+07:17:08 STATUS gemma-4-31b-it: 85 done / 34 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+07:17:09 gemma-4-31b-it: busy, resting 60s
+07:17:09 gemini-3-flash-preview: rate limit, resting 90s
+07:21:05 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:21:39 gemini-3-flash-preview: rate limit, resting 90s
+07:21:40 gemma-4-31b-it: busy, resting 60s
+07:23:41 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:23:41 STATUS gemma-4-31b-it: 87 done / 32 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+07:23:42 gemma-4-31b-it: busy, resting 60s
+07:23:43 gemini-3-flash-preview: rate limit, resting 90s
+07:24:14 gemma-4-26b-a4b-it: busy, resting 60s
+07:28:43 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:28:43 gemini-3-flash-preview: rate limit, resting 90s
+07:28:43 STATUS gemma-4-31b-it: 89 done / 30 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+07:30:21 gemma-4-26b-a4b-it: busy, resting 60s
+07:30:47 gemini-3-flash-preview: rate limit, resting 90s
+07:30:49 gemma-4-31b-it: busy, resting 60s
+07:33:22 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:33:24 gemma-4-31b-it: busy, resting 60s
+07:33:24 gemini-3-flash-preview: rate limit, resting 90s
+07:35:54 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:35:54 STATUS gemma-4-31b-it: 92 done / 27 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+07:36:15 gemma-4-31b-it: busy, resting 60s
+07:36:15 gemini-3-flash-preview: rate limit, resting 90s
+07:38:25 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:38:26 gemma-4-31b-it: busy, resting 60s
+07:38:26 gemini-3-flash-preview: rate limit, resting 90s
+07:40:56 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:40:56 STATUS gemma-4-31b-it: 92 done / 27 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+07:40:57 gemma-4-31b-it: busy, resting 60s
+07:40:58 gemini-3-flash-preview: rate limit, resting 90s
+07:41:29 gemma-4-26b-a4b-it: busy, resting 60s
+07:42:00 gemma-4-31b-it: busy, resting 60s
+07:42:33 gemma-4-26b-a4b-it: busy, resting 60s
+07:42:33 gemini-3-flash-preview: rate limit, resting 90s
+07:44:25 gemma-4-31b-it: busy, resting 60s
+07:44:27 gemma-4-26b-a4b-it: busy, resting 60s
+07:44:27 gemini-3-flash-preview: rate limit, resting 90s
+07:45:29 gemma-4-31b-it: busy, resting 60s
+07:47:30 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:47:30 STATUS gemma-4-31b-it: 93 done / 26 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+07:48:01 gemini-3-flash-preview: rate limit, resting 90s
+07:49:09 gemma-4-31b-it: busy, resting 60s
+07:51:09 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:52:26 gemma-4-31b-it: busy, resting 60s
+07:52:27 gemini-3-flash-preview: rate limit, resting 90s
+07:54:27 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:54:27 STATUS gemma-4-31b-it: 94 done / 25 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+07:54:28 gemma-4-31b-it: busy, resting 60s
+07:54:29 gemini-3-flash-preview: rate limit, resting 90s
+07:56:59 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:57:01 gemma-4-31b-it: busy, resting 60s
+07:57:01 gemini-3-flash-preview: rate limit, resting 90s
+07:57:32 gemma-4-26b-a4b-it: busy, resting 60s
+07:58:05 gemma-4-31b-it: busy, resting 60s
+07:58:32 gemini-3-flash-preview: rate limit, resting 90s
+08:00:35 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:00:35 STATUS gemma-4-31b-it: 94 done / 25 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+08:01:42 gemini-3-flash-preview: rate limit, resting 90s
+08:01:45 gemma-4-31b-it: busy, resting 60s
+08:03:45 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:03:47 gemma-4-31b-it: busy, resting 60s
+08:03:47 gemini-3-flash-preview: rate limit, resting 90s
+08:04:19 gemma-4-26b-a4b-it: busy, resting 60s
+08:05:23 gemma-4-31b-it: busy, resting 60s
+08:07:23 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:07:23 gemini-3-flash-preview: rate limit, resting 90s
+08:07:23 STATUS gemma-4-31b-it: 96 done / 23 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+08:07:26 gemma-4-31b-it: busy, resting 60s
+08:09:56 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:10:22 gemma-4-31b-it: busy, resting 60s
+08:10:22 gemini-3-flash-preview: rate limit, resting 90s
+08:10:30 gemma-4-26b-a4b-it: busy, resting 60s
+08:12:53 gemma-4-31b-it: busy, resting 60s
+08:12:53 STATUS gemma-4-31b-it: 96 done / 23 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+08:12:55 gemma-4-26b-a4b-it: busy, resting 60s
+08:12:55 gemini-3-flash-preview: rate limit, resting 90s
+08:13:57 gemma-4-31b-it: busy, resting 60s
+08:13:58 gemma-4-26b-a4b-it: busy, resting 60s
+08:14:26 gemini-3-flash-preview: rate limit, resting 90s
+08:17:35 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:17:39 gemma-4-31b-it: busy, resting 60s
+08:17:39 gemini-3-flash-preview: rate limit, resting 90s
+08:18:08 gemma-4-26b-a4b-it: busy, resting 60s
+08:18:08 STATUS gemma-4-31b-it: 97 done / 22 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+08:18:42 gemma-4-31b-it: busy, resting 60s
+08:21:09 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:21:10 gemini-3-flash-preview: rate limit, resting 90s
+08:21:11 gemma-4-31b-it: busy, resting 60s
+08:23:42 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:23:42 STATUS gemma-4-31b-it: 97 done / 22 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+08:24:15 gemma-4-31b-it: busy, resting 60s
+08:24:15 gemini-3-flash-preview: rate limit, resting 90s
+08:26:15 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:26:17 gemma-4-31b-it: busy, resting 60s
+08:26:17 gemini-3-flash-preview: rate limit, resting 90s
+08:28:47 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:28:47 STATUS gemma-4-31b-it: 97 done / 22 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+08:28:49 gemma-4-31b-it: busy, resting 60s
+08:28:49 gemini-3-flash-preview: rate limit, resting 90s
+08:29:21 gemma-4-26b-a4b-it: busy, resting 60s
+08:30:54 gemma-4-31b-it: busy, resting 60s
+08:30:56 gemma-4-26b-a4b-it: busy, resting 60s
+08:30:57 gemini-3-flash-preview: rate limit, resting 90s
+08:31:58 gemma-4-31b-it: busy, resting 60s
+08:33:58 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:33:58 STATUS gemma-4-31b-it: 97 done / 22 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+08:34:00 gemma-4-31b-it: busy, resting 60s
+08:34:00 gemini-3-flash-preview: rate limit, resting 90s
+08:34:31 gemma-4-26b-a4b-it: busy, resting 60s
+08:35:03 gemma-4-31b-it: busy, resting 60s
+08:35:35 gemma-4-26b-a4b-it: busy, resting 60s
+08:35:35 gemini-3-flash-preview: rate limit, resting 90s
+08:36:07 gemma-4-31b-it: busy, resting 60s
+08:38:37 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:38:38 gemma-4-31b-it: busy, resting 60s
+08:38:39 gemini-3-flash-preview: rate limit, resting 90s
+08:41:09 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:41:09 STATUS gemma-4-31b-it: 97 done / 22 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+08:41:48 gemini-3-flash-preview: rate limit, resting 90s
+08:41:50 gemma-4-31b-it: busy, resting 60s
+08:43:50 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:43:51 gemma-4-31b-it: busy, resting 60s
+08:43:52 gemini-3-flash-preview: rate limit, resting 90s
+08:44:23 gemma-4-26b-a4b-it: busy, resting 60s
+08:44:55 gemma-4-31b-it: busy, resting 60s
+08:45:22 gemini-3-flash-preview: rate limit, resting 90s
+08:45:27 gemma-4-26b-a4b-it: busy, resting 60s
+08:46:33 STATUS gemma-4-31b-it: 99 done / 20 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+08:46:36 gemma-4-31b-it: busy, resting 60s
+08:48:36 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:48:38 gemma-4-31b-it: busy, resting 60s
+08:48:38 gemini-3-flash-preview: rate limit, resting 90s
+08:51:08 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:51:48 gemini-3-flash-preview: rate limit, resting 90s
+08:51:48 STATUS gemma-4-31b-it: 100 done / 19 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+08:51:51 gemma-4-31b-it: busy, resting 60s
+08:53:51 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:53:53 gemma-4-31b-it: busy, resting 60s
+08:53:53 gemini-3-flash-preview: rate limit, resting 90s
+08:54:24 gemma-4-26b-a4b-it: busy, resting 60s
+08:54:56 gemma-4-31b-it: busy, resting 60s
+08:55:27 gemma-4-26b-a4b-it: busy, resting 60s
+08:55:27 gemini-3-flash-preview: rate limit, resting 90s
+08:59:47 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:59:47 STATUS gemma-4-31b-it: 102 done / 17 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+08:59:51 gemma-4-31b-it: busy, resting 60s
+08:59:51 gemini-3-flash-preview: rate limit, resting 90s
+09:00:20 gemma-4-26b-a4b-it: busy, resting 60s
+09:02:12 gemma-4-31b-it: busy, resting 60s
+09:04:12 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:04:12 gemini-3-flash-preview: rate limit, resting 90s
+09:04:13 gemma-4-31b-it: busy, resting 60s
+09:06:44 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:06:44 STATUS gemma-4-31b-it: 103 done / 16 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+09:07:17 gemma-4-31b-it: busy, resting 60s
+09:07:17 gemini-3-flash-preview: rate limit, resting 90s
+09:09:17 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:09:19 gemma-4-31b-it: busy, resting 60s
+09:09:19 gemini-3-flash-preview: rate limit, resting 90s
+09:11:49 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:11:49 STATUS gemma-4-31b-it: 103 done / 16 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+09:11:50 gemma-4-31b-it: busy, resting 60s
+09:11:51 gemini-3-flash-preview: rate limit, resting 90s
+09:12:24 gemma-4-26b-a4b-it: busy, resting 60s
+09:12:52 gemma-4-31b-it: busy, resting 60s
+09:13:23 gemini-3-flash-preview: rate limit, resting 90s
+09:15:26 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:15:28 gemma-4-31b-it: busy, resting 60s
+09:15:28 gemini-3-flash-preview: rate limit, resting 90s
+09:17:59 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:17:59 STATUS gemma-4-31b-it: 103 done / 16 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+09:18:03 gemma-4-31b-it: busy, resting 60s
+09:18:03 gemini-3-flash-preview: rate limit, resting 90s
+09:20:30 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:20:56 gemma-4-31b-it: busy, resting 60s
+09:20:57 gemini-3-flash-preview: rate limit, resting 90s
+09:21:05 gemma-4-26b-a4b-it: busy, resting 60s
+09:25:02 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:25:02 STATUS gemma-4-31b-it: 105 done / 14 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+09:25:04 gemma-4-31b-it: busy, resting 60s
+09:25:05 gemini-3-flash-preview: rate limit, resting 90s
+09:25:34 gemma-4-26b-a4b-it: busy, resting 60s
+09:27:04 gemma-4-31b-it: busy, resting 60s
+09:29:04 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:29:04 gemini-3-flash-preview: rate limit, resting 90s
+09:29:06 gemma-4-31b-it: busy, resting 60s
+09:31:36 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:31:36 STATUS gemma-4-31b-it: 106 done / 13 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+09:32:40 gemini-3-flash-preview: rate limit, resting 90s
+09:33:20 gemma-4-26b-a4b-it: busy, resting 60s
+09:34:47 gemma-4-31b-it: busy, resting 60s
+09:36:47 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:36:47 gemini-3-flash-preview: rate limit, resting 90s
+09:36:47 STATUS gemma-4-31b-it: 109 done / 10 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+09:37:48 gemma-4-31b-it: busy, resting 60s
+09:39:48 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:39:49 gemma-4-31b-it: busy, resting 60s
+09:39:49 gemini-3-flash-preview: rate limit, resting 90s
+09:40:21 gemma-4-26b-a4b-it: busy, resting 60s
+09:40:53 gemma-4-31b-it: busy, resting 60s
+09:41:20 gemini-3-flash-preview: rate limit, resting 90s
+09:43:24 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:43:24 STATUS gemma-4-31b-it: 110 done / 9 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+09:43:26 gemma-4-31b-it: busy, resting 60s
+09:43:26 gemini-3-flash-preview: rate limit, resting 90s
+09:45:56 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:45:59 gemma-4-31b-it: busy, resting 60s
+09:45:59 gemini-3-flash-preview: rate limit, resting 90s
+09:48:27 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:48:27 STATUS gemma-4-31b-it: 110 done / 9 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+09:48:29 gemma-4-31b-it: busy, resting 60s
+09:48:29 gemini-3-flash-preview: rate limit, resting 90s
+09:49:01 gemma-4-26b-a4b-it: busy, resting 60s
+09:51:09 gemma-4-31b-it: busy, resting 60s
+09:53:10 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:53:10 gemini-3-flash-preview: rate limit, resting 90s
+09:53:12 gemma-4-31b-it: busy, resting 60s
+09:53:44 gemma-4-26b-a4b-it: busy, resting 60s
+09:53:44 STATUS gemma-4-31b-it: 111 done / 8 left, gemma-4-26b-a4b-it: 23 done / 107 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+09:55:54 gemma-4-31b-it: busy, resting 60s
+09:57:54 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:57:55 gemini-3-flash-preview: rate limit, resting 90s
+09:57:57 gemma-4-31b-it: busy, resting 60s
+10:00:27 STATUS gemma-4-31b-it: 112 done / 7 left, gemma-4-26b-a4b-it: 24 done / 106 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+10:00:28 gemma-4-31b-it: busy, resting 60s
+10:00:36 gemini-3-flash-preview: rate limit, resting 90s
+10:02:53 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:02:54 gemma-4-31b-it: busy, resting 60s
+10:02:55 gemini-3-flash-preview: rate limit, resting 90s
+10:03:27 gemma-4-26b-a4b-it: busy, resting 60s
+10:03:56 gemma-4-31b-it: busy, resting 60s
+10:04:27 gemini-3-flash-preview: rate limit, resting 90s
+10:06:30 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:06:30 STATUS gemma-4-31b-it: 112 done / 7 left, gemma-4-26b-a4b-it: 26 done / 104 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+10:06:32 gemma-4-31b-it: busy, resting 60s
+10:06:32 gemini-3-flash-preview: rate limit, resting 90s
+10:09:02 gemma-4-31b-it: busy, resting 60s
+10:09:08 gemini-3-flash-preview: rate limit, resting 90s
+10:09:13 gemma-4-26b-a4b-it: busy, resting 60s
+10:10:44 gemma-4-31b-it: busy, resting 60s
+10:10:47 gemma-4-26b-a4b-it: busy, resting 60s
+10:10:48 gemini-3-flash-preview: rate limit, resting 90s
+10:11:47 gemma-4-31b-it: busy, resting 60s
+10:11:47 STATUS gemma-4-31b-it: 112 done / 7 left, gemma-4-26b-a4b-it: 28 done / 102 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+10:11:52 gemma-4-26b-a4b-it: busy, resting 60s
+10:12:22 gemini-3-flash-preview: rate limit, resting 90s
+10:14:30 gemma-4-31b-it: busy, resting 60s
+10:14:35 gemini-3-flash-preview: rate limit, resting 90s
+10:14:41 gemma-4-26b-a4b-it: busy, resting 60s
+10:16:02 gemma-4-31b-it: busy, resting 60s
+10:17:42 STATUS gemma-4-31b-it: 114 done / 5 left, gemma-4-26b-a4b-it: 30 done / 100 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+10:20:26 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:20:28 gemini-3-flash-preview: rate limit, resting 90s
+10:21:07 gemma-4-31b-it: busy, resting 60s
+10:21:12 gemma-4-26b-a4b-it: busy, resting 60s
+10:22:03 gemini-3-flash-preview: rate limit, resting 90s
+10:22:14 gemma-4-31b-it: busy, resting 60s
+10:23:57 STATUS gemma-4-31b-it: 115 done / 4 left, gemma-4-26b-a4b-it: 31 done / 99 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+10:25:13 gemini-3-flash-preview: rate limit, resting 90s
+10:25:15 gemma-4-31b-it: busy, resting 60s
+10:25:21 gemma-4-26b-a4b-it: busy, resting 60s
+10:27:07 gemma-4-31b-it: busy, resting 60s
+10:27:14 gemini-3-flash-preview: rate limit, resting 90s
+10:29:38 gemma-4-31b-it: busy, resting 60s
+10:29:42 gemma-4-26b-a4b-it: busy, resting 60s
+10:29:42 gemini-3-flash-preview: rate limit, resting 90s
+10:29:42 STATUS gemma-4-31b-it: 117 done / 2 left, gemma-4-26b-a4b-it: 37 done / 93 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+10:31:00 gemma-4-31b-it: busy, resting 60s
+10:31:02 gemma-4-26b-a4b-it: busy, resting 60s
+10:31:19 gemini-3-flash-preview: rate limit, resting 90s
+10:32:03 gemma-4-31b-it: busy, resting 60s
+10:32:04 gemma-4-26b-a4b-it: busy, resting 60s
+10:32:53 gemini-3-flash-preview: rate limit, resting 90s
+10:33:41 gemma-4-26b-a4b-it: busy, resting 60s
+10:33:43 gemma-4-31b-it: busy, resting 60s
+10:34:25 gemini-3-flash-preview: rate limit, resting 90s
+10:34:48 gemma-4-31b-it: busy, resting 60s
+10:34:49 gemma-4-26b-a4b-it: busy, resting 60s
+10:34:49 STATUS gemma-4-31b-it: 118 done / 1 left, gemma-4-26b-a4b-it: 37 done / 93 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+10:35:51 gemma-4-31b-it: busy, resting 60s
+10:35:53 gemma-4-26b-a4b-it: busy, resting 60s
+10:35:56 gemini-3-flash-preview: rate limit, resting 90s
+10:36:55 gemma-4-31b-it: busy, resting 60s
+10:36:57 gemma-4-26b-a4b-it: busy, resting 60s
+10:37:27 gemini-3-flash-preview: rate limit, resting 90s
+10:38:21 gemma-4-26b-a4b-it: busy, resting 60s
+10:38:57 gemini-3-flash-preview: rate limit, resting 90s
+10:39:32 gemma-4-26b-a4b-it: busy, resting 60s
+10:40:29 gemini-3-flash-preview: rate limit, resting 90s
+10:40:29 STATUS gemma-4-31b-it: 119 done / 0 left, gemma-4-26b-a4b-it: 38 done / 92 left, gemini-3-flash-preview: 2 done / 125 left, gemini-3.1-flash-lite: 148 done / 0 left
+10:42:33 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:42:33 TIME LIMIT REACHED
+10:42:33   gemma-4-31b-it: answered 119 this run, 0 left
+10:42:33   gemma-4-26b-a4b-it: answered 38 this run, 92 left
+10:42:33   gemini-3-flash-preview: answered 2 this run, 125 left
+10:42:33   gemini-3.1-flash-lite: answered 148 this run, 0 left
+10:42:33 Run the same command again any time to continue where it stopped.
+18:16:37 gemma-4-26b-a4b-it: 92 questions left
+18:16:37 gemini-3-flash-preview: 125 questions left
+18:18:38 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+18:19:43 gemma-4-26b-a4b-it: busy, resting 60s
+18:20:04 gemini-3-flash-preview: busy, resting 60s
+18:22:44 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+18:22:44 STATUS gemma-4-26b-a4b-it: 0 done / 92 left, gemini-3-flash-preview: 5 done / 120 left
+18:23:44 gemma-4-26b-a4b-it: busy, resting 60s
+18:24:48 gemma-4-26b-a4b-it: busy, resting 60s
+18:25:10 gemini-3-flash-preview: busy, resting 60s
+18:25:51 gemma-4-26b-a4b-it: busy, resting 60s
+18:26:57 gemma-4-26b-a4b-it: busy, resting 60s
+18:27:03 gemini-3-flash-preview: busy, resting 60s
+18:29:40 STATUS gemma-4-26b-a4b-it: 1 done / 91 left, gemini-3-flash-preview: 14 done / 111 left
+18:29:43 gemma-4-26b-a4b-it: busy, resting 60s
+18:30:54 gemma-4-26b-a4b-it: busy, resting 60s
+18:32:02 gemini-3-flash-preview: rate limit, resting 90s
+18:32:04 gemma-4-26b-a4b-it: busy, resting 60s
+18:33:57 gemini-3-flash-preview: rate limit, resting 90s
+18:34:28 gemma-4-26b-a4b-it: busy, resting 60s
+18:35:54 gemini-3-flash-preview: rate limit, resting 90s
+18:35:54 STATUS gemma-4-26b-a4b-it: 6 done / 86 left, gemini-3-flash-preview: 19 done / 106 left
+18:36:41 gemma-4-26b-a4b-it: busy, resting 60s
+18:37:26 gemini-3-flash-preview: rate limit, resting 90s
+18:37:43 gemma-4-26b-a4b-it: busy, resting 60s
+18:38:45 gemma-4-26b-a4b-it: busy, resting 60s
+18:38:58 gemini-3-flash-preview: rate limit, resting 90s
+18:41:48 STATUS gemma-4-26b-a4b-it: 9 done / 83 left, gemini-3-flash-preview: 19 done / 106 left
+18:41:51 gemma-4-26b-a4b-it: busy, resting 60s
+18:41:51 gemini-3-flash-preview: rate limit, resting 90s
+18:43:12 gemma-4-26b-a4b-it: busy, resting 60s
+18:43:35 gemini-3-flash-preview: busy, resting 60s
+18:44:18 gemma-4-26b-a4b-it: busy, resting 60s
+18:44:36 gemini-3-flash-preview: rate limit, resting 90s
+18:45:20 gemma-4-26b-a4b-it: busy, resting 60s
+18:46:08 gemini-3-flash-preview: rate limit, resting 90s
+18:46:21 gemma-4-26b-a4b-it: busy, resting 60s
+18:47:23 gemma-4-26b-a4b-it: busy, resting 60s
+18:47:23 STATUS gemma-4-26b-a4b-it: 10 done / 82 left, gemini-3-flash-preview: 19 done / 106 left
+18:47:41 gemini-3-flash-preview: rate limit, resting 90s
+18:48:25 gemma-4-26b-a4b-it: busy, resting 60s
+18:49:13 gemini-3-flash-preview: rate limit, resting 90s
+18:49:59 gemma-4-26b-a4b-it: busy, resting 60s
+18:50:45 gemini-3-flash-preview: rate limit, resting 90s
+18:51:01 gemma-4-26b-a4b-it: busy, resting 60s
+18:52:03 gemma-4-26b-a4b-it: busy, resting 60s
+18:52:18 gemini-3-flash-preview: rate limit, resting 90s
+18:53:49 STATUS gemma-4-26b-a4b-it: 14 done / 78 left, gemini-3-flash-preview: 19 done / 106 left
+18:53:53 gemma-4-26b-a4b-it: busy, resting 60s
+18:53:53 gemini-3-flash-preview: rate limit, resting 90s
+18:55:10 gemma-4-26b-a4b-it: busy, resting 60s
+18:55:26 gemini-3-flash-preview: rate limit, resting 90s
+18:56:33 gemma-4-26b-a4b-it: busy, resting 60s
+18:56:58 gemini-3-flash-preview: rate limit, resting 90s
+18:57:35 gemma-4-26b-a4b-it: busy, resting 60s
+18:58:30 gemini-3-flash-preview: rate limit, resting 90s
+18:58:38 gemma-4-26b-a4b-it: busy, resting 60s
+18:59:40 gemma-4-26b-a4b-it: busy, resting 60s
+18:59:40 STATUS gemma-4-26b-a4b-it: 16 done / 76 left, gemini-3-flash-preview: 19 done / 106 left
+19:00:01 gemini-3-flash-preview: rate limit, resting 90s
+19:02:40 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+19:02:41 gemini-3-flash-preview: rate limit, resting 90s
+19:03:12 gemma-4-26b-a4b-it: busy, resting 60s
+19:06:13 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+19:06:13 gemini-3-flash-preview: rate limit, resting 90s
+19:06:13 STATUS gemma-4-26b-a4b-it: 16 done / 76 left, gemini-3-flash-preview: 19 done / 106 left
+19:08:14 gemma-4-26b-a4b-it: busy, resting 60s
+19:08:15 gemini-3-flash-preview: rate limit, resting 90s
+19:09:16 gemma-4-26b-a4b-it: busy, resting 60s
+19:09:47 gemini-3-flash-preview: rate limit, resting 90s
+19:10:37 gemma-4-26b-a4b-it: busy, resting 60s
+19:11:20 gemini-3-flash-preview: rate limit, resting 90s
+19:11:20 STATUS gemma-4-26b-a4b-it: 18 done / 74 left, gemini-3-flash-preview: 19 done / 106 left
+19:11:39 gemma-4-26b-a4b-it: busy, resting 60s
+19:12:41 gemma-4-26b-a4b-it: busy, resting 60s
+19:12:50 gemini-3-flash-preview: rate limit, resting 90s
+19:15:42 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+19:15:43 gemini-3-flash-preview: rate limit, resting 90s
+19:16:14 gemma-4-26b-a4b-it: busy, resting 60s
+19:17:17 gemma-4-26b-a4b-it: busy, resting 60s
+19:17:17 gemini-3-flash-preview: rate limit, resting 90s
+19:17:17 STATUS gemma-4-26b-a4b-it: 18 done / 74 left, gemini-3-flash-preview: 19 done / 106 left
+19:18:19 gemma-4-26b-a4b-it: busy, resting 60s
+19:18:49 gemini-3-flash-preview: rate limit, resting 90s
+19:21:20 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+19:21:20 gemini-3-flash-preview: rate limit, resting 90s
+19:21:52 gemma-4-26b-a4b-it: busy, resting 60s
+19:24:42 gemini-3-flash-preview: rate limit, resting 90s
+19:24:42 STATUS gemma-4-26b-a4b-it: 19 done / 73 left, gemini-3-flash-preview: 19 done / 106 left
+19:25:25 gemma-4-26b-a4b-it: busy, resting 60s
+19:26:13 gemini-3-flash-preview: rate limit, resting 90s
+19:26:27 gemma-4-26b-a4b-it: busy, resting 60s
+19:27:46 gemma-4-26b-a4b-it: busy, resting 60s
+19:27:46 gemini-3-flash-preview: rate limit, resting 90s
+19:29:45 STATUS gemma-4-26b-a4b-it: 22 done / 70 left, gemini-3-flash-preview: 19 done / 106 left
+19:30:07 gemini-3-flash-preview: rate limit, resting 90s
+19:30:18 gemma-4-26b-a4b-it: busy, resting 60s
+19:32:27 gemma-4-26b-a4b-it: busy, resting 60s
+19:32:27 gemini-3-flash-preview: rate limit, resting 90s
+19:33:29 gemma-4-26b-a4b-it: busy, resting 60s
+19:34:00 gemini-3-flash-preview: rate limit, resting 90s
+19:34:32 gemma-4-26b-a4b-it: busy, resting 60s
+19:36:11 gemini-3-flash-preview: rate limit, resting 90s
+19:36:11 STATUS gemma-4-26b-a4b-it: 27 done / 65 left, gemini-3-flash-preview: 19 done / 106 left
+19:36:29 gemma-4-26b-a4b-it: busy, resting 60s
+19:37:31 gemma-4-26b-a4b-it: busy, resting 60s
+19:37:44 gemini-3-flash-preview: rate limit, resting 90s
+19:38:34 gemma-4-26b-a4b-it: busy, resting 60s
+19:39:17 gemini-3-flash-preview: rate limit, resting 90s
+19:39:36 gemma-4-26b-a4b-it: busy, resting 60s
+19:40:38 gemma-4-26b-a4b-it: busy, resting 60s
+19:40:50 gemini-3-flash-preview: rate limit, resting 90s
+19:41:40 gemma-4-26b-a4b-it: busy, resting 60s
+19:41:40 STATUS gemma-4-26b-a4b-it: 28 done / 64 left, gemini-3-flash-preview: 19 done / 106 left
+19:42:22 gemini-3-flash-preview: rate limit, resting 90s
+19:42:42 gemma-4-26b-a4b-it: busy, resting 60s
+19:43:44 gemma-4-26b-a4b-it: busy, resting 60s
+19:43:53 gemini-3-flash-preview: rate limit, resting 90s
+19:44:48 gemma-4-26b-a4b-it: busy, resting 60s
+19:45:24 gemini-3-flash-preview: rate limit, resting 90s
+19:45:51 gemma-4-26b-a4b-it: busy, resting 60s
+19:46:52 gemma-4-26b-a4b-it: busy, resting 60s
+19:46:52 STATUS gemma-4-26b-a4b-it: 28 done / 64 left, gemini-3-flash-preview: 19 done / 106 left
+19:46:56 gemini-3-flash-preview: rate limit, resting 90s
+19:47:55 gemma-4-26b-a4b-it: busy, resting 60s
+19:48:29 gemini-3-flash-preview: rate limit, resting 90s
+19:48:57 gemma-4-26b-a4b-it: busy, resting 60s
+19:49:59 gemma-4-26b-a4b-it: busy, resting 60s
+19:49:59 gemini-3-flash-preview: rate limit, resting 90s
+19:51:00 gemma-4-26b-a4b-it: busy, resting 60s
+19:51:30 gemini-3-flash-preview: rate limit, resting 90s
+19:52:02 gemma-4-26b-a4b-it: busy, resting 60s
+19:52:02 STATUS gemma-4-26b-a4b-it: 28 done / 64 left, gemini-3-flash-preview: 19 done / 106 left
+19:55:02 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+19:55:03 gemini-3-flash-preview: rate limit, resting 90s
+19:57:33 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+19:57:33 STATUS gemma-4-26b-a4b-it: 28 done / 64 left, gemini-3-flash-preview: 19 done / 106 left
+19:57:34 gemini-3-flash-preview: rate limit, resting 90s
+19:58:06 gemma-4-26b-a4b-it: busy, resting 60s
+19:59:07 gemma-4-26b-a4b-it: busy, resting 60s
+19:59:07 gemini-3-flash-preview: rate limit, resting 90s
+20:00:09 gemma-4-26b-a4b-it: busy, resting 60s
+20:00:39 gemini-3-flash-preview: rate limit, resting 90s
+20:01:11 gemma-4-26b-a4b-it: busy, resting 60s
+20:02:13 gemma-4-26b-a4b-it: busy, resting 60s
+20:02:14 gemini-3-flash-preview: rate limit, resting 90s
+20:04:45 STATUS gemma-4-26b-a4b-it: 29 done / 63 left, gemini-3-flash-preview: 19 done / 106 left
+20:04:47 gemma-4-26b-a4b-it: busy, resting 60s
+20:04:48 gemini-3-flash-preview: rate limit, resting 90s
+20:06:01 gemma-4-26b-a4b-it: busy, resting 60s
+20:06:20 gemini-3-flash-preview: rate limit, resting 90s
+20:07:08 gemma-4-26b-a4b-it: busy, resting 60s
+20:07:51 gemini-3-flash-preview: rate limit, resting 90s
+20:08:11 gemma-4-26b-a4b-it: busy, resting 60s
+20:09:12 gemma-4-26b-a4b-it: busy, resting 60s
+20:09:22 gemini-3-flash-preview: rate limit, resting 90s
+20:10:14 gemma-4-26b-a4b-it: busy, resting 60s
+20:10:14 STATUS gemma-4-26b-a4b-it: 30 done / 62 left, gemini-3-flash-preview: 19 done / 106 left
+20:10:53 gemini-3-flash-preview: rate limit, resting 90s
+20:11:16 gemma-4-26b-a4b-it: busy, resting 60s
+20:12:18 gemma-4-26b-a4b-it: busy, resting 60s
+20:12:24 gemini-3-flash-preview: rate limit, resting 90s
+20:15:21 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+20:15:21 STATUS gemma-4-26b-a4b-it: 30 done / 62 left, gemini-3-flash-preview: 19 done / 106 left
+20:15:21 gemini-3-flash-preview: rate limit, resting 90s
+20:15:52 gemma-4-26b-a4b-it: busy, resting 60s
+20:16:54 gemma-4-26b-a4b-it: busy, resting 60s
+20:16:54 gemini-3-flash-preview: rate limit, resting 90s
+20:18:14 gemma-4-26b-a4b-it: busy, resting 60s
+20:18:26 gemini-3-flash-preview: rate limit, resting 90s
+21:08:43 gemma-4-26b-a4b-it: no reply (Remote end closed connection without response), resting 30s
+21:08:43 STATUS gemma-4-26b-a4b-it: 31 done / 61 left, gemini-3-flash-preview: 19 done / 106 left
+21:08:43 gemini-3-flash-preview: no reply (<urlopen error [Errno 11001] getaddrinfo failed>), resting 30s
+23:13:12 gemma-4-26b-a4b-it: busy, resting 60s
+23:13:12 gemini-3-flash-preview: rate limit, resting 90s
+23:13:12 STATUS gemma-4-26b-a4b-it: 31 done / 61 left, gemini-3-flash-preview: 19 done / 106 left
+23:14:13 gemma-4-26b-a4b-it: busy, resting 60s
+23:14:44 gemini-3-flash-preview: rate limit, resting 90s
+23:16:51 gemma-4-26b-a4b-it: busy, resting 60s
+23:16:52 gemini-3-flash-preview: rate limit, resting 90s
+23:17:53 gemma-4-26b-a4b-it: busy, resting 60s
+23:18:23 gemini-3-flash-preview: rate limit, resting 90s
+23:18:23 STATUS gemma-4-26b-a4b-it: 32 done / 60 left, gemini-3-flash-preview: 19 done / 106 left
+23:18:54 gemma-4-26b-a4b-it: busy, resting 60s
+23:19:56 gemma-4-26b-a4b-it: busy, resting 60s
+23:19:56 gemini-3-flash-preview: rate limit, resting 90s
+23:20:58 gemma-4-26b-a4b-it: busy, resting 60s
+23:21:28 gemini-3-flash-preview: rate limit, resting 90s
+23:22:18 gemma-4-26b-a4b-it: busy, resting 60s
+23:23:01 gemini-3-flash-preview: rate limit, resting 90s
+23:23:20 gemma-4-26b-a4b-it: busy, resting 60s
+23:24:22 gemma-4-26b-a4b-it: busy, resting 60s
+23:24:22 STATUS gemma-4-26b-a4b-it: 32 done / 60 left, gemini-3-flash-preview: 19 done / 106 left
+23:24:31 gemini-3-flash-preview: rate limit, resting 90s
+23:26:24 gemma-4-26b-a4b-it: busy, resting 60s
+23:26:25 gemini-3-flash-preview: rate limit, resting 90s
+23:27:26 gemma-4-26b-a4b-it: busy, resting 60s
+23:27:57 gemini-3-flash-preview: rate limit, resting 90s
+23:28:29 gemma-4-26b-a4b-it: busy, resting 60s
+23:29:31 gemma-4-26b-a4b-it: busy, resting 60s
+23:29:31 gemini-3-flash-preview: rate limit, resting 90s
+23:29:31 STATUS gemma-4-26b-a4b-it: 32 done / 60 left, gemini-3-flash-preview: 19 done / 106 left
+23:30:40 gemma-4-26b-a4b-it: busy, resting 60s
+23:31:01 gemini-3-flash-preview: rate limit, resting 90s
+23:31:42 gemma-4-26b-a4b-it: busy, resting 60s
+23:32:33 gemini-3-flash-preview: rate limit, resting 90s
+23:32:44 gemma-4-26b-a4b-it: busy, resting 60s
+23:35:28 STATUS gemma-4-26b-a4b-it: 35 done / 57 left, gemini-3-flash-preview: 19 done / 106 left
+23:36:06 gemma-4-26b-a4b-it: busy, resting 60s
+23:36:06 gemini-3-flash-preview: rate limit, resting 90s
+23:37:08 gemma-4-26b-a4b-it: busy, resting 60s
+23:37:38 gemini-3-flash-preview: rate limit, resting 90s
+23:39:00 gemma-4-26b-a4b-it: busy, resting 60s
+23:39:09 gemini-3-flash-preview: rate limit, resting 90s
+23:40:16 gemma-4-26b-a4b-it: busy, resting 60s
+23:40:41 gemini-3-flash-preview: rate limit, resting 90s
+23:40:41 STATUS gemma-4-26b-a4b-it: 39 done / 53 left, gemini-3-flash-preview: 20 done / 105 left
+23:41:36 gemma-4-26b-a4b-it: busy, resting 60s
+23:42:12 gemini-3-flash-preview: rate limit, resting 90s
+23:42:38 gemma-4-26b-a4b-it: busy, resting 60s
+23:43:47 gemma-4-26b-a4b-it: busy, resting 60s
+23:43:48 gemini-3-flash-preview: rate limit, resting 90s
+23:44:49 gemma-4-26b-a4b-it: busy, resting 60s
+23:45:19 gemini-3-flash-preview: rate limit, resting 90s
+23:45:51 gemma-4-26b-a4b-it: busy, resting 60s
+23:45:51 STATUS gemma-4-26b-a4b-it: 42 done / 50 left, gemini-3-flash-preview: 20 done / 105 left
+23:47:20 gemini-3-flash-preview: rate limit, resting 90s
+23:47:23 gemma-4-26b-a4b-it: busy, resting 60s
+23:48:23 gemma-4-26b-a4b-it: busy, resting 60s
+23:48:51 gemini-3-flash-preview: rate limit, resting 90s
+23:49:25 gemma-4-26b-a4b-it: busy, resting 60s
+23:50:23 gemini-3-flash-preview: rate limit, resting 90s
+23:51:19 STATUS gemma-4-26b-a4b-it: 44 done / 48 left, gemini-3-flash-preview: 20 done / 105 left
+23:51:21 gemma-4-26b-a4b-it: busy, resting 60s
+23:51:55 gemini-3-flash-preview: rate limit, resting 90s
+23:52:29 gemma-4-26b-a4b-it: busy, resting 60s
+23:53:27 gemini-3-flash-preview: rate limit, resting 90s
+23:53:31 gemma-4-26b-a4b-it: busy, resting 60s
+23:54:33 gemma-4-26b-a4b-it: busy, resting 60s
+23:55:00 gemini-3-flash-preview: rate limit, resting 90s
+23:55:35 gemma-4-26b-a4b-it: busy, resting 60s
+23:56:32 gemini-3-flash-preview: rate limit, resting 90s
+23:56:32 STATUS gemma-4-26b-a4b-it: 45 done / 47 left, gemini-3-flash-preview: 20 done / 105 left
+23:56:59 gemma-4-26b-a4b-it: busy, resting 60s
+23:58:02 gemma-4-26b-a4b-it: busy, resting 60s
+23:58:05 gemini-3-flash-preview: rate limit, resting 90s
+23:59:58 gemma-4-26b-a4b-it: busy, resting 60s
+23:59:58 gemini-3-flash-preview: rate limit, resting 90s
+00:01:00 gemma-4-26b-a4b-it: busy, resting 60s
+00:01:30 gemini-3-flash-preview: rate limit, resting 90s
+00:02:01 gemma-4-26b-a4b-it: busy, resting 60s
+00:02:01 STATUS gemma-4-26b-a4b-it: 46 done / 46 left, gemini-3-flash-preview: 20 done / 105 left
+00:03:02 gemma-4-26b-a4b-it: busy, resting 60s
+00:03:03 gemini-3-flash-preview: rate limit, resting 90s
+00:04:50 gemma-4-26b-a4b-it: busy, resting 60s
+00:04:50 gemini-3-flash-preview: rate limit, resting 90s
+00:07:18 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+00:09:18 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:09:19 gemini-3-flash-preview: rate limit, resting 90s
+00:09:50 gemma-4-26b-a4b-it: busy, resting 60s
+00:11:10 gemma-4-26b-a4b-it: busy, resting 60s
+00:11:10 gemini-3-flash-preview: rate limit, resting 90s
+00:12:11 gemma-4-26b-a4b-it: busy, resting 60s
+00:12:42 gemini-3-flash-preview: rate limit, resting 90s
+00:12:42 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+00:15:12 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:15:12 gemini-3-flash-preview: rate limit, resting 90s
+00:15:44 gemma-4-26b-a4b-it: busy, resting 60s
+00:16:45 gemma-4-26b-a4b-it: busy, resting 60s
+00:16:46 gemini-3-flash-preview: rate limit, resting 90s
+00:17:47 gemma-4-26b-a4b-it: busy, resting 60s
+00:17:47 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+00:18:17 gemini-3-flash-preview: rate limit, resting 90s
+00:20:48 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:20:48 gemini-3-flash-preview: rate limit, resting 90s
+00:23:18 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:23:18 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+00:23:19 gemini-3-flash-preview: rate limit, resting 90s
+00:23:50 gemma-4-26b-a4b-it: busy, resting 60s
+00:24:52 gemma-4-26b-a4b-it: busy, resting 60s
+00:24:52 gemini-3-flash-preview: rate limit, resting 90s
+00:25:53 gemma-4-26b-a4b-it: busy, resting 60s
+00:26:24 gemini-3-flash-preview: rate limit, resting 90s
+00:26:55 gemma-4-26b-a4b-it: busy, resting 60s
+00:27:56 gemma-4-26b-a4b-it: busy, resting 60s
+00:27:57 gemini-3-flash-preview: rate limit, resting 90s
+00:30:57 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:30:57 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+00:30:57 gemini-3-flash-preview: rate limit, resting 90s
+00:31:29 gemma-4-26b-a4b-it: busy, resting 60s
+00:34:29 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:34:29 gemini-3-flash-preview: rate limit, resting 90s
+00:37:00 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:37:00 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+00:37:00 gemini-3-flash-preview: rate limit, resting 90s
+00:39:30 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:39:31 gemini-3-flash-preview: rate limit, resting 90s
+00:42:01 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:42:01 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+00:42:01 gemini-3-flash-preview: rate limit, resting 90s
+00:44:31 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:44:32 gemini-3-flash-preview: rate limit, resting 90s
+00:47:02 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:47:02 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+00:47:03 gemini-3-flash-preview: rate limit, resting 90s
+00:47:34 gemma-4-26b-a4b-it: busy, resting 60s
+00:50:34 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:50:34 gemini-3-flash-preview: rate limit, resting 90s
+00:53:04 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:53:04 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+00:53:05 gemini-3-flash-preview: rate limit, resting 90s
+00:55:35 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:55:35 gemini-3-flash-preview: rate limit, resting 90s
+00:58:06 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+00:58:06 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+00:58:06 gemini-3-flash-preview: rate limit, resting 90s
+00:58:37 gemma-4-26b-a4b-it: busy, resting 60s
+00:59:38 gemma-4-26b-a4b-it: busy, resting 60s
+00:59:39 gemini-3-flash-preview: rate limit, resting 90s
+01:00:40 gemma-4-26b-a4b-it: busy, resting 60s
+01:01:11 gemini-3-flash-preview: rate limit, resting 90s
+01:01:43 gemma-4-26b-a4b-it: busy, resting 60s
+01:04:43 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+01:04:44 gemini-3-flash-preview: rate limit, resting 90s
+01:04:44 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+01:05:15 gemma-4-26b-a4b-it: busy, resting 60s
+01:06:16 gemma-4-26b-a4b-it: busy, resting 60s
+01:06:16 gemini-3-flash-preview: rate limit, resting 90s
+01:09:16 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+01:09:16 gemini-3-flash-preview: rate limit, resting 90s
+01:11:47 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+01:11:47 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+01:11:47 gemini-3-flash-preview: rate limit, resting 90s
+01:12:18 gemma-4-26b-a4b-it: busy, resting 60s
+01:15:18 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+01:15:23 gemini-3-flash-preview: rate limit, resting 90s
+01:15:51 gemma-4-26b-a4b-it: busy, resting 60s
+01:18:51 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+01:18:51 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+01:18:52 gemini-3-flash-preview: rate limit, resting 90s
+01:21:22 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+01:21:23 gemini-3-flash-preview: rate limit, resting 90s
+01:23:53 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+01:23:53 STATUS gemma-4-26b-a4b-it: 48 done / 44 left, gemini-3-flash-preview: 20 done / 105 left
+01:23:53 gemini-3-flash-preview: rate limit, resting 90s
+01:26:23 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+01:26:24 gemini-3-flash-preview: rate limit, resting 90s
+01:26:55 gemma-4-26b-a4b-it: busy, resting 60s
+07:23:17 gemma-4-26b-a4b-it: 44 questions left
+07:23:17 gemini-3-flash-preview: 105 questions left
+07:25:17 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:25:18 gemini-3-flash-preview: rate limit, resting 90s
+07:25:49 gemma-4-26b-a4b-it: busy, resting 60s
+07:28:49 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:28:49 gemini-3-flash-preview: rate limit, resting 90s
+07:28:49 STATUS gemma-4-26b-a4b-it: 0 done / 44 left, gemini-3-flash-preview: 0 done / 105 left
+07:29:21 gemma-4-26b-a4b-it: busy, resting 60s
+07:32:21 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:32:26 gemini-3-flash-preview: rate limit, resting 90s
+07:34:53 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:34:53 STATUS gemma-4-26b-a4b-it: 0 done / 44 left, gemini-3-flash-preview: 0 done / 105 left
+07:35:21 gemini-3-flash-preview: rate limit, resting 90s
+07:35:25 gemma-4-26b-a4b-it: busy, resting 60s
+07:36:26 gemma-4-26b-a4b-it: busy, resting 60s
+07:36:54 gemini-3-flash-preview: rate limit, resting 90s
+07:39:28 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:39:28 gemini-3-flash-preview: rate limit, resting 90s
+07:41:52 STATUS gemma-4-26b-a4b-it: 1 done / 43 left, gemini-3-flash-preview: 0 done / 105 left
+07:43:04 gemini-3-flash-preview: rate limit, resting 90s
+07:43:16 gemma-4-26b-a4b-it: busy, resting 60s
+07:44:53 gemma-4-26b-a4b-it: busy, resting 60s
+07:44:54 gemini-3-flash-preview: rate limit, resting 90s
+07:48:00 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+07:48:00 STATUS gemma-4-26b-a4b-it: 5 done / 39 left, gemini-3-flash-preview: 0 done / 105 left
+07:48:01 gemini-3-flash-preview: rate limit, resting 90s
+07:50:15 gemini-3-flash-preview: rate limit, resting 90s
+07:50:34 gemma-4-26b-a4b-it: busy, resting 60s
+07:53:22 gemini-3-flash-preview: rate limit, resting 90s
+07:53:22 STATUS gemma-4-26b-a4b-it: 11 done / 33 left, gemini-3-flash-preview: 0 done / 105 left
+07:53:32 gemma-4-26b-a4b-it: busy, resting 60s
+07:54:33 gemma-4-26b-a4b-it: busy, resting 60s
+07:54:55 gemini-3-flash-preview: rate limit, resting 90s
+07:55:35 gemma-4-26b-a4b-it: busy, resting 60s
+07:56:27 gemini-3-flash-preview: rate limit, resting 90s
+07:57:37 gemma-4-26b-a4b-it: busy, resting 60s
+07:57:58 gemini-3-flash-preview: rate limit, resting 90s
+08:00:25 STATUS gemma-4-26b-a4b-it: 18 done / 26 left, gemini-3-flash-preview: 0 done / 105 left
+08:00:45 gemini-3-flash-preview: rate limit, resting 90s
+08:00:48 gemma-4-26b-a4b-it: busy, resting 60s
+08:03:38 gemini-3-flash-preview: rate limit, resting 90s
+08:05:19 gemini-3-flash-preview: rate limit, resting 90s
+08:05:22 gemma-4-26b-a4b-it: busy, resting 60s
+08:06:23 gemma-4-26b-a4b-it: busy, resting 60s
+08:06:23 STATUS gemma-4-26b-a4b-it: 26 done / 18 left, gemini-3-flash-preview: 0 done / 105 left
+08:06:50 gemini-3-flash-preview: rate limit, resting 90s
+08:09:11 gemini-3-flash-preview: rate limit, resting 90s
+08:09:23 gemma-4-26b-a4b-it: busy, resting 60s
+08:12:23 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:12:23 STATUS gemma-4-26b-a4b-it: 29 done / 15 left, gemini-3-flash-preview: 0 done / 105 left
+08:12:24 gemini-3-flash-preview: rate limit, resting 90s
+08:14:27 gemma-4-26b-a4b-it: busy, resting 60s
+08:14:27 gemini-3-flash-preview: rate limit, resting 90s
+08:16:56 gemini-3-flash-preview: rate limit, resting 90s
+08:17:07 gemma-4-26b-a4b-it: busy, resting 60s
+08:18:10 STATUS gemma-4-26b-a4b-it: 34 done / 10 left, gemini-3-flash-preview: 0 done / 105 left
+08:18:18 gemma-4-26b-a4b-it: busy, resting 60s
+08:18:27 gemini-3-flash-preview: rate limit, resting 90s
+08:19:19 gemma-4-26b-a4b-it: busy, resting 60s
+08:19:59 gemini-3-flash-preview: rate limit, resting 90s
+08:22:54 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:22:54 gemini-3-flash-preview: rate limit, resting 90s
+08:25:25 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:25:25 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+08:25:25 gemini-3-flash-preview: rate limit, resting 90s
+08:25:56 gemma-4-26b-a4b-it: busy, resting 60s
+08:28:56 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:28:56 gemini-3-flash-preview: rate limit, resting 90s
+08:31:27 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:31:27 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+08:31:27 gemini-3-flash-preview: rate limit, resting 90s
+08:31:58 gemma-4-26b-a4b-it: busy, resting 60s
+08:34:59 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:34:59 gemini-3-flash-preview: rate limit, resting 90s
+08:37:29 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:37:29 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+08:37:30 gemini-3-flash-preview: rate limit, resting 90s
+08:40:00 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:40:01 gemini-3-flash-preview: rate limit, resting 90s
+08:40:32 gemma-4-26b-a4b-it: busy, resting 60s
+08:43:32 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:43:32 gemini-3-flash-preview: rate limit, resting 90s
+08:43:32 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+08:46:02 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:46:03 gemini-3-flash-preview: rate limit, resting 90s
+08:48:33 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:48:33 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+08:48:34 gemini-3-flash-preview: rate limit, resting 90s
+08:49:05 gemma-4-26b-a4b-it: busy, resting 60s
+08:52:05 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:52:06 gemini-3-flash-preview: rate limit, resting 90s
+08:54:36 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:54:36 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+08:54:36 gemini-3-flash-preview: rate limit, resting 90s
+08:57:06 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:57:07 gemini-3-flash-preview: rate limit, resting 90s
+08:59:37 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+08:59:37 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+08:59:37 gemini-3-flash-preview: rate limit, resting 90s
+09:02:07 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:02:08 gemini-3-flash-preview: rate limit, resting 90s
+09:02:39 gemma-4-26b-a4b-it: busy, resting 60s
+09:03:41 gemma-4-26b-a4b-it: busy, resting 60s
+09:03:41 gemini-3-flash-preview: rate limit, resting 90s
+09:04:42 gemma-4-26b-a4b-it: busy, resting 60s
+09:04:42 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+09:05:13 gemini-3-flash-preview: rate limit, resting 90s
+09:07:43 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:07:43 gemini-3-flash-preview: rate limit, resting 90s
+09:10:13 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:10:13 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+09:10:14 gemini-3-flash-preview: rate limit, resting 90s
+09:10:45 gemma-4-26b-a4b-it: busy, resting 60s
+09:13:45 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:13:46 gemini-3-flash-preview: rate limit, resting 90s
+09:14:17 gemma-4-26b-a4b-it: busy, resting 60s
+09:15:19 gemma-4-26b-a4b-it: busy, resting 60s
+09:15:19 gemini-3-flash-preview: rate limit, resting 90s
+09:15:19 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+09:18:19 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:18:20 gemini-3-flash-preview: rate limit, resting 90s
+09:20:50 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:20:50 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+09:20:50 gemini-3-flash-preview: rate limit, resting 90s
+09:21:22 gemma-4-26b-a4b-it: busy, resting 60s
+09:24:22 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:24:23 gemini-3-flash-preview: rate limit, resting 90s
+09:26:53 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:26:53 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+09:26:53 gemini-3-flash-preview: rate limit, resting 90s
+09:29:23 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:29:24 gemini-3-flash-preview: rate limit, resting 90s
+09:31:54 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:31:54 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+09:31:54 gemini-3-flash-preview: rate limit, resting 90s
+09:32:25 gemma-4-26b-a4b-it: busy, resting 60s
+09:35:26 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:35:26 gemini-3-flash-preview: rate limit, resting 90s
+09:37:56 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:37:56 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+09:37:57 gemini-3-flash-preview: rate limit, resting 90s
+09:38:28 gemma-4-26b-a4b-it: busy, resting 60s
+09:41:28 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:41:29 gemini-3-flash-preview: rate limit, resting 90s
+09:42:00 gemma-4-26b-a4b-it: busy, resting 60s
+09:43:03 gemma-4-26b-a4b-it: busy, resting 60s
+09:43:03 gemini-3-flash-preview: rate limit, resting 90s
+09:43:03 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+09:44:04 gemma-4-26b-a4b-it: busy, resting 60s
+09:44:35 gemini-3-flash-preview: rate limit, resting 90s
+09:45:06 gemma-4-26b-a4b-it: busy, resting 60s
+09:48:06 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:48:07 gemini-3-flash-preview: rate limit, resting 90s
+09:48:07 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+09:48:38 gemma-4-26b-a4b-it: busy, resting 60s
+09:49:39 gemma-4-26b-a4b-it: busy, resting 60s
+09:49:40 gemini-3-flash-preview: rate limit, resting 90s
+09:50:41 gemma-4-26b-a4b-it: busy, resting 60s
+09:51:12 gemini-3-flash-preview: rate limit, resting 90s
+09:51:43 gemma-4-26b-a4b-it: busy, resting 60s
+09:54:44 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+09:54:44 gemini-3-flash-preview: rate limit, resting 90s
+09:54:44 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+09:55:15 gemma-4-26b-a4b-it: busy, resting 60s
+09:56:17 gemma-4-26b-a4b-it: busy, resting 60s
+09:56:17 gemini-3-flash-preview: rate limit, resting 90s
+09:57:18 gemma-4-26b-a4b-it: busy, resting 60s
+09:57:49 gemini-3-flash-preview: rate limit, resting 90s
+10:00:19 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:00:19 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+10:00:19 gemini-3-flash-preview: rate limit, resting 90s
+10:02:50 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:02:50 gemini-3-flash-preview: rate limit, resting 90s
+10:03:22 gemma-4-26b-a4b-it: busy, resting 60s
+10:06:22 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:06:23 gemini-3-flash-preview: rate limit, resting 90s
+10:06:23 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+10:06:54 gemma-4-26b-a4b-it: busy, resting 60s
+10:07:56 gemma-4-26b-a4b-it: busy, resting 60s
+10:07:56 gemini-3-flash-preview: rate limit, resting 90s
+10:10:56 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:10:57 gemini-3-flash-preview: rate limit, resting 90s
+10:13:27 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:13:27 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+10:13:28 gemini-3-flash-preview: rate limit, resting 90s
+10:13:59 gemma-4-26b-a4b-it: busy, resting 60s
+10:16:59 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:17:00 gemini-3-flash-preview: rate limit, resting 90s
+10:19:30 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:19:30 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+10:19:30 gemini-3-flash-preview: rate limit, resting 90s
+10:20:01 gemma-4-26b-a4b-it: busy, resting 60s
+10:21:03 gemma-4-26b-a4b-it: busy, resting 60s
+10:21:03 gemini-3-flash-preview: rate limit, resting 90s
+10:22:04 gemma-4-26b-a4b-it: busy, resting 60s
+10:22:35 gemini-3-flash-preview: rate limit, resting 90s
+10:25:05 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:25:05 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+10:25:06 gemini-3-flash-preview: rate limit, resting 90s
+10:25:37 gemma-4-26b-a4b-it: busy, resting 60s
+10:26:38 gemma-4-26b-a4b-it: busy, resting 60s
+10:26:39 gemini-3-flash-preview: rate limit, resting 90s
+10:27:40 gemma-4-26b-a4b-it: busy, resting 60s
+10:28:11 gemini-3-flash-preview: rate limit, resting 90s
+10:30:41 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:30:41 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+10:30:42 gemini-3-flash-preview: rate limit, resting 90s
+10:33:12 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:33:12 gemini-3-flash-preview: rate limit, resting 90s
+10:35:42 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:35:42 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+10:35:43 gemini-3-flash-preview: rate limit, resting 90s
+10:36:14 gemma-4-26b-a4b-it: busy, resting 60s
+10:37:16 gemma-4-26b-a4b-it: busy, resting 60s
+10:37:16 gemini-3-flash-preview: rate limit, resting 90s
+10:40:16 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:40:16 gemini-3-flash-preview: rate limit, resting 90s
+10:42:47 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:42:47 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+10:42:47 gemini-3-flash-preview: rate limit, resting 90s
+10:45:17 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:45:18 gemini-3-flash-preview: rate limit, resting 90s
+10:47:48 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:47:48 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+10:47:48 gemini-3-flash-preview: rate limit, resting 90s
+10:48:20 gemma-4-26b-a4b-it: busy, resting 60s
+10:51:20 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:51:21 gemini-3-flash-preview: rate limit, resting 90s
+10:51:52 gemma-4-26b-a4b-it: busy, resting 60s
+10:52:53 gemma-4-26b-a4b-it: busy, resting 60s
+10:52:54 gemini-3-flash-preview: rate limit, resting 90s
+10:52:54 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+10:53:55 gemma-4-26b-a4b-it: busy, resting 60s
+10:54:25 gemini-3-flash-preview: rate limit, resting 90s
+10:54:57 gemma-4-26b-a4b-it: busy, resting 60s
+10:55:58 gemma-4-26b-a4b-it: busy, resting 60s
+10:55:58 gemini-3-flash-preview: rate limit, resting 90s
+10:58:59 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+10:58:59 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+10:58:59 gemini-3-flash-preview: rate limit, resting 90s
+10:59:31 gemma-4-26b-a4b-it: busy, resting 60s
+11:02:31 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:02:32 gemini-3-flash-preview: rate limit, resting 90s
+11:03:03 gemma-4-26b-a4b-it: busy, resting 60s
+11:04:04 gemma-4-26b-a4b-it: busy, resting 60s
+11:04:05 gemini-3-flash-preview: rate limit, resting 90s
+11:04:05 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+11:05:07 gemma-4-26b-a4b-it: busy, resting 60s
+11:05:37 gemini-3-flash-preview: rate limit, resting 90s
+11:08:07 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:08:08 gemini-3-flash-preview: rate limit, resting 90s
+11:10:38 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:10:38 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+11:10:39 gemini-3-flash-preview: rate limit, resting 90s
+11:11:10 gemma-4-26b-a4b-it: busy, resting 60s
+11:14:10 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:14:10 gemini-3-flash-preview: rate limit, resting 90s
+11:16:40 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:16:40 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+11:16:41 gemini-3-flash-preview: rate limit, resting 90s
+11:17:12 gemma-4-26b-a4b-it: busy, resting 60s
+11:18:13 gemma-4-26b-a4b-it: busy, resting 60s
+11:18:13 gemini-3-flash-preview: rate limit, resting 90s
+11:19:14 gemma-4-26b-a4b-it: busy, resting 60s
+11:19:45 gemini-3-flash-preview: rate limit, resting 90s
+11:20:16 gemma-4-26b-a4b-it: busy, resting 60s
+11:21:17 gemma-4-26b-a4b-it: busy, resting 60s
+11:21:18 gemini-3-flash-preview: rate limit, resting 90s
+11:24:18 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:24:18 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+11:24:19 gemini-3-flash-preview: rate limit, resting 90s
+11:24:50 gemma-4-26b-a4b-it: busy, resting 60s
+11:27:50 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:27:51 gemini-3-flash-preview: rate limit, resting 90s
+11:28:22 gemma-4-26b-a4b-it: busy, resting 60s
+11:31:22 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:31:22 gemini-3-flash-preview: rate limit, resting 90s
+11:31:22 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+11:31:53 gemma-4-26b-a4b-it: busy, resting 60s
+11:32:55 gemma-4-26b-a4b-it: busy, resting 60s
+11:32:55 gemini-3-flash-preview: rate limit, resting 90s
+11:35:55 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:35:56 gemini-3-flash-preview: rate limit, resting 90s
+11:38:26 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:38:26 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+11:38:26 gemini-3-flash-preview: rate limit, resting 90s
+11:40:56 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:40:57 gemini-3-flash-preview: rate limit, resting 90s
+11:43:27 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:43:27 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+11:43:27 gemini-3-flash-preview: rate limit, resting 90s
+11:45:58 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:45:58 gemini-3-flash-preview: rate limit, resting 90s
+11:48:28 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:48:28 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+11:48:28 gemini-3-flash-preview: rate limit, resting 90s
+11:49:00 gemma-4-26b-a4b-it: busy, resting 60s
+11:52:00 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:52:00 gemini-3-flash-preview: rate limit, resting 90s
+11:52:31 gemma-4-26b-a4b-it: busy, resting 60s
+11:53:33 gemma-4-26b-a4b-it: busy, resting 60s
+11:53:33 gemini-3-flash-preview: rate limit, resting 90s
+11:53:33 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+11:54:34 gemma-4-26b-a4b-it: busy, resting 60s
+11:55:05 gemini-3-flash-preview: rate limit, resting 90s
+11:55:37 gemma-4-26b-a4b-it: busy, resting 60s
+11:56:38 gemma-4-26b-a4b-it: busy, resting 60s
+11:56:39 gemini-3-flash-preview: rate limit, resting 90s
+11:59:39 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+11:59:39 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+11:59:39 gemini-3-flash-preview: rate limit, resting 90s
+12:00:11 gemma-4-26b-a4b-it: busy, resting 60s
+12:01:12 gemma-4-26b-a4b-it: busy, resting 60s
+12:01:12 gemini-3-flash-preview: rate limit, resting 90s
+12:02:13 gemma-4-26b-a4b-it: busy, resting 60s
+12:02:44 gemini-3-flash-preview: rate limit, resting 90s
+12:05:14 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:05:14 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+12:05:14 gemini-3-flash-preview: rate limit, resting 90s
+12:05:46 gemma-4-26b-a4b-it: busy, resting 60s
+12:08:46 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:08:46 gemini-3-flash-preview: rate limit, resting 90s
+12:09:17 gemma-4-26b-a4b-it: busy, resting 60s
+12:10:18 gemma-4-26b-a4b-it: busy, resting 60s
+12:10:19 gemini-3-flash-preview: rate limit, resting 90s
+12:10:19 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+12:11:20 gemma-4-26b-a4b-it: busy, resting 60s
+12:11:50 gemini-3-flash-preview: rate limit, resting 90s
+12:12:22 gemma-4-26b-a4b-it: busy, resting 60s
+12:13:23 gemma-4-26b-a4b-it: busy, resting 60s
+12:13:23 gemini-3-flash-preview: rate limit, resting 90s
+12:14:25 gemma-4-26b-a4b-it: busy, resting 60s
+12:14:55 gemini-3-flash-preview: rate limit, resting 90s
+12:17:25 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:17:25 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+12:17:26 gemini-3-flash-preview: rate limit, resting 90s
+12:19:56 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:19:56 gemini-3-flash-preview: rate limit, resting 90s
+12:20:28 gemma-4-26b-a4b-it: busy, resting 60s
+12:21:31 gemma-4-26b-a4b-it: busy, resting 60s
+12:21:31 gemini-3-flash-preview: rate limit, resting 90s
+12:24:31 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:24:31 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+12:24:32 gemini-3-flash-preview: rate limit, resting 90s
+12:25:03 gemma-4-26b-a4b-it: busy, resting 60s
+12:26:06 gemma-4-26b-a4b-it: busy, resting 60s
+12:26:07 gemini-3-flash-preview: rate limit, resting 90s
+12:29:07 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:29:08 gemini-3-flash-preview: rate limit, resting 90s
+12:29:39 gemma-4-26b-a4b-it: busy, resting 60s
+12:29:39 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+12:30:41 gemma-4-26b-a4b-it: busy, resting 60s
+12:30:41 gemini-3-flash-preview: rate limit, resting 90s
+12:33:41 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:33:42 gemini-3-flash-preview: rate limit, resting 90s
+12:34:13 gemma-4-26b-a4b-it: busy, resting 60s
+12:37:13 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:37:15 gemini-3-flash-preview: rate limit, resting 90s
+12:37:15 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+12:37:46 gemma-4-26b-a4b-it: busy, resting 60s
+12:38:48 gemma-4-26b-a4b-it: busy, resting 60s
+12:38:48 gemini-3-flash-preview: rate limit, resting 90s
+12:39:50 gemma-4-26b-a4b-it: busy, resting 60s
+12:40:20 gemini-3-flash-preview: rate limit, resting 90s
+12:40:52 gemma-4-26b-a4b-it: busy, resting 60s
+12:41:53 gemma-4-26b-a4b-it: busy, resting 60s
+12:41:53 gemini-3-flash-preview: rate limit, resting 90s
+12:42:55 gemma-4-26b-a4b-it: busy, resting 60s
+12:42:55 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+12:43:26 gemini-3-flash-preview: rate limit, resting 90s
+12:45:56 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:45:56 gemini-3-flash-preview: rate limit, resting 90s
+12:46:28 gemma-4-26b-a4b-it: busy, resting 60s
+12:47:29 gemma-4-26b-a4b-it: busy, resting 60s
+12:47:29 gemini-3-flash-preview: rate limit, resting 90s
+12:48:30 gemma-4-26b-a4b-it: busy, resting 60s
+12:48:30 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+12:49:02 gemini-3-flash-preview: rate limit, resting 90s
+12:51:32 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:51:32 gemini-3-flash-preview: rate limit, resting 90s
+12:54:02 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:54:02 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+12:54:03 gemini-3-flash-preview: rate limit, resting 90s
+12:54:34 gemma-4-26b-a4b-it: busy, resting 60s
+12:57:34 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+12:57:35 gemini-3-flash-preview: rate limit, resting 90s
+12:58:07 gemma-4-26b-a4b-it: busy, resting 60s
+12:59:09 gemma-4-26b-a4b-it: busy, resting 60s
+12:59:09 gemini-3-flash-preview: rate limit, resting 90s
+12:59:09 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+13:02:10 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+13:02:10 gemini-3-flash-preview: rate limit, resting 90s
+13:02:41 gemma-4-26b-a4b-it: busy, resting 60s
+13:05:42 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+13:05:42 gemini-3-flash-preview: rate limit, resting 90s
+13:05:42 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+13:06:13 gemma-4-26b-a4b-it: busy, resting 60s
+13:09:13 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+13:09:14 gemini-3-flash-preview: rate limit, resting 90s
+13:09:45 gemma-4-26b-a4b-it: busy, resting 60s
+13:10:46 gemma-4-26b-a4b-it: busy, resting 60s
+13:10:47 gemini-3-flash-preview: rate limit, resting 90s
+13:10:47 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+13:13:47 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+13:13:48 gemini-3-flash-preview: rate limit, resting 90s
+13:14:19 gemma-4-26b-a4b-it: busy, resting 60s
+13:17:19 gemma-4-26b-a4b-it: no reply (The read operation timed out), resting 30s
+13:17:19 gemini-3-flash-preview: rate limit, resting 90s
+13:17:19 STATUS gemma-4-26b-a4b-it: 36 done / 8 left, gemini-3-flash-preview: 0 done / 105 left
+13:19:49 gemma-4-26b-a4b-it: busy, resting 60s
+13:19:50 gemini-3-flash-preview: rate limit, resting 90s
+13:20:51 gemma-4-26b-a4b-it: busy, resting 60s
+13:21:22 gemini-3-flash-preview: rate limit, resting 90s
+13:21:53 gemma-4-26b-a4b-it: busy, resting 60s
+13:24:53 gemini-3-flash-preview: rate limit, resting 90s
+13:24:53 STATUS gemma-4-26b-a4b-it: 38 done / 6 left, gemini-3-flash-preview: 0 done / 105 left
+13:24:53 TIME LIMIT REACHED
+13:24:53   gemma-4-26b-a4b-it: answered 38 this run, 6 left
+13:24:53   gemini-3-flash-preview: answered 0 this run, 105 left
+13:24:53 Run the same command again any time to continue where it stopped.

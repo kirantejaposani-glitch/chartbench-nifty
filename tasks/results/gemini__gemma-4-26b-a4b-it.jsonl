@@ -41,3 +41,104 @@
 {"id": "easy_037_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "higher high only", "parsed": "higher high only", "answer": "higher high only", "correct": true}
 {"id": "hard_001_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "lower low only", "parsed": "lower low only", "answer": "inside", "correct": false}
 {"id": "easy_039_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "higher high only", "parsed": "higher high only", "answer": "higher high only", "correct": true}
+{"id": "easy_014_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "6", "parsed": "6", "answer": "6", "correct": true}
+{"id": "easy_021_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "A", "parsed": "A", "answer": "A", "correct": true}
+{"id": "hard_028_bb_close", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "below the lower band", "parsed": "below the lower band", "answer": "below the lower band", "correct": true}
+{"id": "medium_031_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "6", "parsed": "6", "answer": "6", "correct": true}
+{"id": "medium_010_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "medium_039_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "medium_034_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "3", "parsed": "3", "answer": "3", "correct": true}
+{"id": "hard_001_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "7", "parsed": "7", "answer": "6", "correct": false}
+{"id": "hard_013_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "hard_008_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "hard_034_bb_close", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "hard_030_bb_close", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "medium_011_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "A", "parsed": "A", "answer": "A", "correct": true}
+{"id": "hard_006_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "higher high only", "parsed": "higher high only", "answer": "lower low only", "correct": false}
+{"id": "easy_033_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "hard_035_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "5", "parsed": "5", "answer": "4", "correct": false}
+{"id": "hard_013_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "hard_030_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "higher high only", "parsed": "higher high only", "answer": "lower low only", "correct": false}
+{"id": "hard_020_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "A", "parsed": "A", "answer": "A", "correct": true}
+{"id": "medium_035_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "medium_025_bb_close", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "medium_018_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "medium_014_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "hard_003_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "5", "parsed": "5", "answer": "7", "correct": false}
+{"id": "medium_017_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "A", "parsed": "A", "answer": "B", "correct": false}
+{"id": "easy_017_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "hard_035_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "hard_037_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "hard_024_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "outside", "parsed": "outside", "answer": "higher high only", "correct": false}
+{"id": "easy_018_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "easy_002_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "medium_039_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "5", "parsed": "5", "answer": "5", "correct": true}
+{"id": "easy_024_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "hard_028_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "3", "parsed": "3", "answer": "1", "correct": false}
+{"id": "hard_013_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside", "parsed": "inside", "answer": "lower low only", "correct": false}
+{"id": "hard_022_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "hard_022_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "9", "parsed": "9", "answer": "9", "correct": true}
+{"id": "hard_001_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "medium_018_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "hard_032_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "hard_009_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "higher high only", "parsed": "higher high only", "answer": "higher high only", "correct": true}
+{"id": "hard_004_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "higher high only", "parsed": "higher high only", "answer": "lower low only", "correct": false}
+{"id": "medium_036_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "medium_014_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "8", "parsed": "8", "answer": "6", "correct": false}
+{"id": "easy_001_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "medium_019_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "outside", "parsed": "outside", "answer": "lower low only", "correct": false}
+{"id": "easy_027_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "5", "parsed": "5", "answer": "4", "correct": false}
+{"id": "medium_003_bb_close", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "medium_036_bb_close", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "hard_018_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "9", "parsed": "9", "answer": "7", "correct": false}
+{"id": "hard_008_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside", "parsed": "inside", "answer": "outside", "correct": false}
+{"id": "medium_002_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "easy_025_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "easy_010_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "A", "parsed": "A", "answer": "B", "correct": false}
+{"id": "hard_026_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "easy_030_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "medium_033_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "medium_022_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "outside", "parsed": "outside", "answer": "higher high only", "correct": false}
+{"id": "easy_005_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "medium_010_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "hard_018_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "easy_033_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "higher high only", "parsed": "higher high only", "answer": "higher high only", "correct": true}
+{"id": "hard_037_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "4", "parsed": "4", "answer": "4", "correct": true}
+{"id": "easy_019_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "5", "parsed": "5", "answer": "5", "correct": true}
+{"id": "easy_038_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "lower low only", "parsed": "lower low only", "answer": "lower low only", "correct": true}
+{"id": "medium_025_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "hard_033_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "lower low only", "parsed": "lower low only", "answer": "lower low only", "correct": true}
+{"id": "hard_030_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "hard_005_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "7", "parsed": "7", "answer": "9", "correct": false}
+{"id": "easy_035_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "medium_026_bb_close", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "medium_011_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "medium_000_bb_close", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "easy_011_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside", "parsed": "inside", "answer": "inside", "correct": true}
+{"id": "medium_020_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "medium_011_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "outside", "parsed": "outside", "answer": "higher high only", "correct": false}
+{"id": "medium_024_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "hard_011_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "hard_029_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "hard_025_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "A", "parsed": "A", "answer": "A", "correct": true}
+{"id": "hard_013_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "5", "parsed": "5", "answer": "4", "correct": false}
+{"id": "medium_001_bb_close", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "hard_012_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside", "parsed": "inside", "answer": "outside", "correct": false}
+{"id": "medium_032_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "easy_027_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "A", "parsed": "A", "answer": "A", "correct": true}
+{"id": "easy_009_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "higher high only", "parsed": "higher high only", "answer": "higher high only", "correct": true}
+{"id": "medium_026_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "hard_001_bb_close", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside the bands", "parsed": "inside the bands", "answer": "inside the bands", "correct": true}
+{"id": "medium_030_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "easy_004_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "3", "parsed": "3", "answer": "3", "correct": true}
+{"id": "hard_021_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "higher high only", "parsed": "higher high only", "answer": "higher high only", "correct": true}
+{"id": "medium_007_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "green", "parsed": "green", "answer": "green", "correct": true}
+{"id": "medium_021_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "6", "parsed": "6", "answer": "6", "correct": true}
+{"id": "easy_028_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "lower low only", "parsed": "lower low only", "answer": "lower low only", "correct": true}
+{"id": "easy_010_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "inside", "parsed": "inside", "answer": "inside", "correct": true}
+{"id": "hard_021_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "A", "parsed": "A", "answer": "A", "correct": true}
+{"id": "medium_004_last_color", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "red", "parsed": "red", "answer": "red", "correct": true}
+{"id": "medium_022_ab_higher_high", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "B", "parsed": "B", "answer": "B", "correct": true}
+{"id": "hard_031_hh_ll", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "outside", "parsed": "outside", "answer": "lower low only", "correct": false}
+{"id": "easy_002_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "3", "parsed": "3", "answer": "3", "correct": true}
+{"id": "hard_027_green_count_last10", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "raw": "4", "parsed": "4", "answer": "5", "correct": false}
