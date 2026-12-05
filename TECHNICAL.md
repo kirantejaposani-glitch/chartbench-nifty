@@ -137,7 +137,20 @@ Unreadable replies: 0% for every model.
 
 **Practical takeaway for traders:** an AI assistant can be trusted to tell you a candle's colour or where it closed against a band. It should **not** be trusted, without checking, to say whether a bar broke the previous high or low, or to count bars. Those are exactly the reads many entry rules depend on.
 
-### 5.4 Limits of these numbers
+### 5.4 Beyond trading: charts as a general stress test
+
+Each question type isolates a general visual skill, and charts make that skill measurable because every answer is exact and every difficulty knob (size, crowding, closeness) can be turned on purpose.
+
+| Chart question | General visual skill | Where the same skill matters |
+|---|---|---|
+| Did the bar break the previous high / low? | Comparing the edges of two small neighbouring objects | Engineering drawings, X-rays, dashboards |
+| Count green bars in the last 10 | Counting small repeated objects | Cells in microscopy, items on a shelf, table rows |
+| Highs 0.1–0.3 ATR apart | Seeing fine differences | Quality inspection, gauges and meters |
+| 150 bars + 3 overlapping lines | Reading detail in clutter | Busy screens, maps, satellite images |
+
+We tested charts only, so transfer to these domains is a **hypothesis our results suggest, not a result we measured**. The pipeline design (render images from structured data, compute answers from that data, control difficulty) carries over directly to such domains wherever the ground truth can be generated.
+
+### 5.5 Limits of these numbers
 
 - Some cells are small (for example only 3 true "inside" and 3 true "outside" HH/LL questions in the core set), so single percentages can move by 10+ points with a few answers.
 - Two models are partial (see table).
